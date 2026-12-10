@@ -1,8 +1,10 @@
 # Python
 __pycache__/
 *.py[cod]
+*.so
 .venv/
 venv/
+.env
 
 # Jupyter
 .ipynb_checkpoints/
@@ -11,18 +13,14 @@ venv/
 *.log
 tempCodeRunnerFile.py
 
-# Dataset
-Car Damage Severity Assessment.v6i.folder/dataset/
-
-# Old model checkpoints
-best_model_v2.pth
-best_model.pth
-
-# Dataset files
+# Dataset images
 Car Damage Severity Assessment.v6i.folder/dataset/
 Car Damage Severity Assessment.v6i.folder/train/
 Car Damage Severity Assessment.v6i.folder/valid/
 Car Damage Severity Assessment.v6i.folder/test/
+Car Damage Severity Assessment.v6i.folder/test_image_1.jpg
+
+# Dataset archives
 *.zip
 
 # Version 1 files
@@ -32,4 +30,12 @@ Car Damage Severity Assessment.v6i.folder/test/
 # Old model checkpoints
 best_model.pth
 best_model_v2.pth
-Car Damage Severity Assessment.v6i.folder/test_image_1.jpg
+
+# Keep the final trained model
+!best_model_final.pth
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
