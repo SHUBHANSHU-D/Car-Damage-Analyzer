@@ -19,7 +19,9 @@ from model import CarDamageModel
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # Model path
-MODEL_PATH = Path(r"D:\Car_Damage_Analyzer\best_model_final.pth")
+PROJECT_DIR = Path(__file__).resolve().parent
+
+MODEL_PATH = PROJECT_DIR / "best_model_final.pth"
 # Classes
 classes = ["Minor", "Moderate", "Severe"]
 def estimate_repair_cost(damage):
