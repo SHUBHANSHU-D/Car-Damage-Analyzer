@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+tempCodeRunnerFile.py
+
+# Dataset
+Car Damage Severity Assessment.v6i.folder/dataset/
+
+# Old model checkpoints
+best_model_v2.pth
+best_model.pth
+
+# Dataset files
+Car Damage Severity Assessment.v6i.folder/dataset/
+Car Damage Severity Assessment.v6i.folder/train/
+Car Damage Severity Assessment.v6i.folder/valid/
+Car Damage Severity Assessment.v6i.folder/test/
+*.zip
+
+# Version 1 files
+*.npy
+*.pkl
+
+# Old model checkpoints
+best_model.pth
+best_model_v2.pth
+Car Damage Severity Assessment.v6i.folder/test_image_1.jpg
